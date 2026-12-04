@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-03T07:20:15Z",
+  "updated": "2026-12-04T14:50:43Z",
   "items": [
+    {
+      "id": "2f7f5b5942230737",
+      "title": "Highlights from The 50 Best Restaurants Latin America",
+      "source": "The 50",
+      "sourceId": "the50-yt",
+      "link": "https://www.youtube.com/watch?v=js797T3q6PE",
+      "date": "2026-12-03T12:35:52Z",
+      "thumb": "https://i3.ytimg.com/vi/js797T3q6PE/hqdefault.jpg",
+      "excerpt": "The region's culinary stars gathered in Guadalajara for the unveiling of The 50 Best Restaurants Latin America 2026, sponsored by S.Pellegrino & Acqua Panna. Here's a look at what went down. Stay…",
+      "tags": [
+        "awards"
+      ]
+    },
     {
       "id": "7d9a843b34a6b4a4",
       "title": "The 50 Best Restaurants Latin America 2026 | Awards Ceremony Guadalajara",
@@ -157,16 +170,6 @@
       "date": "2026-10-27T15:51:01Z",
       "thumb": "https://i3.ytimg.com/vi/2WQmHjYUTwA/hqdefault.jpg",
       "excerpt": "At Üeya, chef Juan Camilo Saman draws on one of Ecuador’s most cherished coastal traditions to create a dish with a story to tell. Inspired by la cangrejada, a traditional coastal gathering centred…"
-    },
-    {
-      "id": "505634cedf9c63bb",
-      "title": "Inside The Omakase Restaurant Putting Ecuadorian Gastronomy on the Map",
-      "source": "The 50",
-      "sourceId": "the50-yt",
-      "link": "https://www.youtube.com/watch?v=whM1mjh6cPk",
-      "date": "2026-10-27T13:56:59Z",
-      "thumb": "https://i4.ytimg.com/vi/whM1mjh6cPk/hqdefault.jpg",
-      "excerpt": "BREAKING: Üeya in Guayaquil wins the Visa One to Watch Award 2026, as part of The 50 Best Restaurants Latin America. At just 32, chef Juan Camilo Saman is putting Ecuadorian gastronomy on the map…"
     }
   ]
 }
