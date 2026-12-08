@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-05T15:37:48Z",
+  "updated": "2026-12-08T18:25:54Z",
   "items": [
+    {
+      "id": "b6110165ac43cb74",
+      "title": "The 22 Best Under-$30 Wines of 2026",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/buy-this-booze/best-value-wines-2026/",
+      "date": "2026-12-08T13:30:42Z",
+      "excerpt": "Yes, you can find delicious, affordable wine on a budget. The issue is that the sheer number of wines priced below $30 at the grocery store or massive wine retailer can be mind-numbing. And although…"
+    },
+    {
+      "id": "786669daddbceb3d",
+      "title": "We Asked 15 Bartenders: What’s the Most Underrated Cask-Strength Bourbon? (2026)",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/wa-most-underrated-cask-strength-bourbon-2026/",
+      "date": "2026-12-08T11:55:44Z",
+      "excerpt": "In whiskey parlance, a cask-strength bourbon is a bourbon that’s bottled at the proof it is when it’s finished aging in the barrel without the addition of water to bring down the alcohol by volume…"
+    },
+    {
+      "id": "8d675c83f6674a54",
+      "title": "The VinePair Podcast: Is It Time to Return to Classic Cocktails?",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/vp-podcasts-return-to-classic-cocktails/",
+      "date": "2026-12-08T11:30:50Z",
+      "excerpt": "Today on the “VinePair Podcast,” Adam, Joanna, and Zach wonder whether public sentiment has swung back toward classic cocktails. Should old-school drinks be the focal point for most bar programs…"
+    },
+    {
+      "id": "a40bbc0d173c66bb",
+      "title": "We Asked 5 Bartenders What Makes the Perfect Guinness Pour. Here’s What They Said",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/we-asked-5-bartenders-what-makes-the-perfect-guinness-pour/",
+      "date": "2026-12-08T11:30:30Z",
+      "excerpt": "There’s something iconic about a perfectly poured pint of Guinness. From its deep ruby-black color and creamy white head to the mesmerizing cascade of bubbles as the beer settles, it’s a drink that’s…"
+    },
+    {
+      "id": "f95853c7ffce9861",
+      "title": "Why Does my Martini Look Like It’s Dressed for Berghain?",
+      "source": "Punch",
+      "sourceId": "punch",
+      "link": "https://punchdrink.com/articles/martini-accessories-jewelry-cocktail-garnish-trend/",
+      "date": "2026-12-08T11:00:29Z",
+      "excerpt": "These designers are outfitting the cocktail in the jewelry and industrial-chic garnishes it deserves."
+    },
+    {
+      "id": "89daa0725af5f691",
+      "title": "Teddy’s opens at The Shepherd Mayfair",
+      "source": "CLASS",
+      "sourceId": "class",
+      "link": "http://classbarmag.com/news/fullstory.php/aid/2476/Teddy_92s_opens_at_The_Shepherd_Mayfair.html",
+      "date": "2026-12-08T05:00:00Z",
+      "excerpt": "Teddy’s, the new cocktail bar at The Shepherd Mayfair, has now opened its doors."
+    },
+    {
+      "id": "f330fcd2ae7404bb",
+      "title": "Modern Coffee Cocktails",
+      "source": "Imbibe",
+      "sourceId": "imbibe",
+      "link": "https://imbibemagazine.com/coffee-spiked-cocktail-recipes/",
+      "date": "2026-12-07T15:28:02Z",
+      "excerpt": "Creative ways to incorporate coffee into your cocktail shaker."
+    },
+    {
+      "id": "8f5073352683cbb7",
+      "title": "The 7 Best Gins to Gift This Holiday (2026)",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/buy-this-booze/the-7-best-gins-to-gift-this-holiday-2026/",
+      "date": "2026-12-07T14:00:12Z",
+      "excerpt": "Gin is one of the most favorable spirits in the U.S. right now, with cocktails like the Martini and the Negroni maintaining their hold on drinkers and the Gimlet making its comeback. And while…"
+    },
+    {
+      "id": "1d74e546475562a4",
+      "title": "The 27 Best New Breweries of 2026, According to Beer Pros",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/best-new-breweries-2026/",
+      "date": "2026-12-07T11:55:36Z",
+      "excerpt": "In a shaky fiscal climate with spiking raw-material costs and declining beer sales, opening a new brewery seemingly runs counter to reality. Optimism? In this economy? But defying the odds is nothing…"
+    },
+    {
+      "id": "1444c58d0770e746",
+      "title": "Hamish Smith: London's bar scene is burning - burning hot!",
+      "source": "CLASS",
+      "sourceId": "class",
+      "link": "http://classbarmag.com/news/fullstory.php/aid/2474/Hamish_Smith:_London_s_bar_scene_is_burning_-_burning_hot!.html",
+      "date": "2026-12-07T05:00:00Z",
+      "excerpt": "Contrary to a gathering opinion that the UK’s capital has had its day as the world centre of cocktail bars, Hamish Smith argues that it is actually in a constant loop of regeneration."
+    },
     {
       "id": "8ad8c7079c73ffef",
       "title": "Drink of the Week: Almave Nonalcoholic Paloma",
@@ -92,15 +182,6 @@
       "excerpt": "This episode of The Buildout is brought to you by Farmer’s Gin. As a bartender, I’m always looking for spirits I’d feel confident pouring and recommending to guests, and Farmer’s Gin is one of them…"
     },
     {
-      "id": "8468f5f1337b2f0a",
-      "title": "Give the Gift That’s Meant to Be Shared",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/give-the-gift-thats-meant-to-be-shared/",
-      "date": "2026-12-03T11:30:14Z",
-      "excerpt": "A good bottle of wine is like a magnet, drawing people together for shared meals and telling stories. From the celebratory opening of the cork to the clinking of glasses, the first sniff to the final…"
-    },
-    {
       "id": "305e3b86c61eca2e",
       "title": "Without These Drinks, Is It Even the Holidays?",
       "source": "Punch",
@@ -110,15 +191,6 @@
       "excerpt": "Celebrate the season with a dozen festive staples from around the world."
     },
     {
-      "id": "62319f14e945ec32",
-      "title": "Wine 101: American Wine Stories: Ducard Vineyards — East Coast Urban Exodus Runs Into Wine",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/wine-101-podcast-american-wine-stories-ducard-vineyards/",
-      "date": "2026-12-03T11:00:01Z",
-      "excerpt": "This episode of Wine 101 is brought to you by Meiomi. Celebrate your holiday season to the fullest by bringing, or hosting with, the bottle that makes a lasting impression even after the last drop…"
-    },
-    {
       "id": "fa68f834290ab719",
       "title": "Giorgio Bargiani leaves Connaught Bar for Donovan Bar role",
       "source": "CLASS",
@@ -126,27 +198,6 @@
       "link": "http://classbarmag.com/news/fullstory.php/aid/2473/Giorgio_Bargiani_leaves_Connaught_Bar_for_Donovan_Bar_role.html",
       "date": "2026-12-03T05:00:00Z",
       "bar": "Connaught Bar"
-    },
-    {
-      "id": "c8bf24f05f5ddcfc",
-      "title": "The 50 Best Spirits of 2026",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/best-spirits-2026/",
-      "date": "2026-12-02T11:55:57Z",
-      "excerpt": "Check out the best spirits from previous years here! Whiskey has dominated the spirits industry zeitgeist for decades. That can likewise be seen in our yearly 50 Best Spirits lists, where a whiskey…",
-      "tags": [
-        "awards"
-      ]
-    },
-    {
-      "id": "102e25adc1fb113d",
-      "title": "Silver Oak Wines to Pair With Your Holiday Celebration Style",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/silver-oak-holiday-celebration/",
-      "date": "2026-12-02T11:30:17Z",
-      "excerpt": "Between packing your suitcase, finishing work deadlines before PTO, and running countless last-minute errands before go time, holiday travel can feel like running a marathon. And if you’re not the…"
     },
     {
       "id": "d190db324c077a90",
@@ -167,24 +218,6 @@
       "excerpt": "Don Julio Tequila, Official Spirit Partner of the EE BAFTA Film Awards, has launched a programme that will see one UK bar team take over the Don Julio Winners' Bar at the Film Awards on 21st…"
     },
     {
-      "id": "4d5b442e6c63da46",
-      "title": "We Asked 17 Sommeliers: What’s the Best Holiday Wine and Food Pairing?",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/wa-somms-favorite-holiday-food-wine-pairing/",
-      "date": "2026-12-01T14:00:48Z",
-      "excerpt": "There’s a lot that goes into planning the perfect holiday meal. Even once you’ve tackled the grocery shopping list and gathered your recipes, a host’s work is hardly done. At that point, it’s time…"
-    },
-    {
-      "id": "d339aa660b423470",
-      "title": "The 7 Best Bourbons to Gift This Holiday (2026)",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/buy-this-booze/best-bourbons-to-gift-2026/",
-      "date": "2026-12-01T11:55:57Z",
-      "excerpt": "Finding the perfect gift for the whiskey lovers in your life can be tricky. It’s all a matter of taste, and you want to make sure your loved one receives the right bottle. And in the world of…"
-    },
-    {
       "id": "72653b941d580697",
       "title": "What Are You Pouring for the Holidays?",
       "source": "Imbibe",
@@ -201,15 +234,6 @@
       "link": "https://punchdrink.com/articles/most-popular-best-cocktail-recipes-november-2026/",
       "date": "2026-11-30T11:00:10Z",
       "excerpt": "Here are the drinks that you couldn’t get enough of this month."
-    },
-    {
-      "id": "0582565068e5fedd",
-      "title": "Review: Georgie’s Bar at Corinthia London",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2468/Review:_Georgie_92s_Bar_at_Corinthia_London_.html",
-      "date": "2026-11-30T05:00:00Z",
-      "excerpt": "Class editor Hamish Smith visits Tom Kerridge's latest venue - not a restaurant but a bar."
     },
     {
       "id": "88c1ed93abc3e598",
@@ -230,15 +254,6 @@
       "excerpt": "Our favorite takes on the timeless template—classic, dirty, modern and beyond."
     },
     {
-      "id": "c86be6aee1fbc335",
-      "title": "Glencairn's Guide to the Perfect Spirit Serve",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2463/Glencairn_s_Guide_to_the_Perfect_Spirit_Serve.html",
-      "date": "2026-11-26T05:00:00Z",
-      "excerpt": "When so much care goes into creating a premium spirit, the choice of glass should never be an afterthought, writes Darren McGinn, Glencairn Crystal Spirits Account Manager."
-    },
-    {
       "id": "2b4da30c02b72899",
       "title": "Angelos Bafas departs Cato as Francesco 'Franky' Delfino joins as GM",
       "source": "CLASS",
@@ -246,15 +261,6 @@
       "link": "http://classbarmag.com/news/fullstory.php/aid/2464/Angelos_Bafas_departs_Cato_as_Francesco__Franky__Delfino_joins_as_GM.html",
       "date": "2026-11-26T05:00:00Z",
       "excerpt": "Angelos Bafas has left Cato – the bar he co-opened with hospitality group Bart & Taylor a year ago – while Francesco 'Franky' Delfino has taken over at the bar as GM and creative lead."
-    },
-    {
-      "id": "a514a568790f76b4",
-      "title": "Blood Orange Cocktails to Brighten Winter Nights",
-      "source": "Imbibe",
-      "sourceId": "imbibe",
-      "link": "https://imbibemagazine.com/blood-orange-cocktails-to-brighten-winter-nights/",
-      "date": "2026-11-25T15:50:30Z",
-      "excerpt": "Brighten winter nights with cocktails featuring this crimson-tinged citrus."
     },
     {
       "id": "3bbc15f3bfaafe70",
@@ -293,24 +299,6 @@
       "excerpt": "Titusz’s modernized Wine Cup keeps its Victorian spirit while employing a few modern techniques."
     },
     {
-      "id": "657edadfc3e68bc9",
-      "title": "Go-To Wines for Thanksgiving",
-      "source": "Imbibe",
-      "sourceId": "imbibe",
-      "link": "https://imbibemagazine.com/wines-for-thanksgiving/",
-      "date": "2026-11-23T15:14:19Z",
-      "excerpt": "Elevate each course with the right pairing."
-    },
-    {
-      "id": "552faea88475c722",
-      "title": "Uncanned Music Makes You Want to Linger at the Bar",
-      "source": "Punch",
-      "sourceId": "punch",
-      "link": "https://punchdrink.com/articles/uncanned-music-audio-hi-fi-bars-restaurants/",
-      "date": "2026-11-23T15:00:02Z",
-      "excerpt": "An interview with the team behind the audio at some of the best bars and restaurants."
-    },
-    {
       "id": "122ba01e48b777f2",
       "title": "CLASS Winter 2026 launches",
       "source": "CLASS",
@@ -327,15 +315,6 @@
       "link": "http://classbarmag.com/news/fullstory.php/aid/2457/Schofield_92s_Bar_London_opens.html",
       "date": "2026-11-23T05:00:00Z",
       "excerpt": "Joe and Daniel Schofield have opened the sequel to their eponymous Manchester bar in Seven Dials, Covent Garden."
-    },
-    {
-      "id": "174258936be4993d",
-      "title": "The Best Cocktails to Make This Holiday Season",
-      "source": "Punch",
-      "sourceId": "punch",
-      "link": "https://punchdrink.com/articles/best-holiday-thanksgiving-christmas-cocktail-recipes-2026/",
-      "date": "2026-11-20T14:00:57Z",
-      "excerpt": "Our highly curated list of the drinks we’re craving right now."
     }
   ]
 }
