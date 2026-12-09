@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-04T14:50:43Z",
+  "updated": "2026-12-09T20:58:09Z",
   "items": [
+    {
+      "id": "f1f1c7fcfc860f25",
+      "title": "Highlights from The 50 Best Vineyards 2026",
+      "source": "The 50",
+      "sourceId": "the50-yt",
+      "link": "https://www.youtube.com/watch?v=FyoXhhSv9BQ",
+      "date": "2026-12-09T16:48:14Z",
+      "thumb": "https://i3.ytimg.com/vi/FyoXhhSv9BQ/hqdefault.jpg",
+      "excerpt": "Highlights from The 50 Best Vineyards. The most prestigious names in the global wine scene gathered in Santiago last week for the unveiling of The 50 Best Vineyards 2026. Stay tuned for more…",
+      "tags": [
+        "awards"
+      ]
+    },
     {
       "id": "2f7f5b5942230737",
       "title": "Highlights from The 50 Best Restaurants Latin America",
@@ -160,16 +173,6 @@
       "tags": [
         "awards"
       ]
-    },
-    {
-      "id": "767c9824491e3631",
-      "title": "Ecuador on a Plate",
-      "source": "The 50",
-      "sourceId": "the50-yt",
-      "link": "https://www.youtube.com/shorts/2WQmHjYUTwA",
-      "date": "2026-10-27T15:51:01Z",
-      "thumb": "https://i3.ytimg.com/vi/2WQmHjYUTwA/hqdefault.jpg",
-      "excerpt": "At Üeya, chef Juan Camilo Saman draws on one of Ecuador’s most cherished coastal traditions to create a dish with a story to tell. Inspired by la cangrejada, a traditional coastal gathering centred…"
     }
   ]
 }
