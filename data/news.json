@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-09T20:58:09Z",
+  "updated": "2026-12-10T22:42:49Z",
   "items": [
+    {
+      "id": "4cba3522768ce29c",
+      "title": "The 10 Most Expensive Bordeaux Wines in the World (2026)",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/most-expensive-bordeaux-wines-2026/",
+      "date": "2026-12-10T14:00:59Z",
+      "excerpt": "Bordeaux will always carry a connotation of luxury. While its price tags don’t quite reach the same heights as other esteemed regions like Burgundy and Napa, Bordeaux has been at the apex of fine…"
+    },
+    {
+      "id": "fa7748b0aff18ea0",
+      "title": "The 25 Best Champagnes for 2026",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/buy-this-booze/best-champagne-2026/",
+      "date": "2026-12-10T11:55:27Z",
+      "excerpt": "For a region known for making just one very specific style of wine, there’s a surprising amount of diversity to be found in Champagne. Though producers here work with strict farming and production…"
+    },
+    {
+      "id": "c29923839f7a05d4",
+      "title": "The Buildout Podcast: Kinda Nice",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/the-buildout/kinda-nice/",
+      "date": "2026-12-10T11:30:44Z",
+      "excerpt": "This episode of The Buildout is brought to you by Farmer’s Gin. As a bartender, I’m always looking for spirits I’d feel confident pouring and recommending to guests, and Farmer’s Gin is one of them…"
+    },
+    {
+      "id": "89da6a8f1b1a0533",
+      "title": "Transport Yourself to the Southeast of France With Sun-soaked Wines From the IGP Méditerranée",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/igp-mediterranee/",
+      "date": "2026-12-10T11:30:26Z",
+      "excerpt": "Tucked in the Southeastern corner of France, stretching from the Côte d’Azur up to the Alps, striped by the Var, Durance, and Drôme Rivers, and reaching north with the Rhône, you’ll find the IGP…"
+    },
+    {
+      "id": "10201671704903bc",
+      "title": "Wine 101: American Wine Stories: Gamay in Monterey?! A Chat About a New-ish American Wine Discovery",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/wine-101-american-wine-stories-gamay-in-monterey/",
+      "date": "2026-12-10T11:00:40Z",
+      "excerpt": "When Adam Lee came back from Beaujolais, he couldn’t get Keith out of his head. Then, he met Jeff; then, he met Scott. On this episode of “Wine 101,” Keith recounts his recent trip to California…"
+    },
+    {
+      "id": "9f85d6a737629797",
+      "title": "Review: The Keelson, Edinburgh",
+      "source": "CLASS",
+      "sourceId": "class",
+      "link": "http://classbarmag.com/news/fullstory.php/aid/2485/Review:_The_Keelson,_Edinburgh_.html",
+      "date": "2026-12-10T05:00:00Z",
+      "excerpt": "Scotland reviewer Natasha Corfield has found her new favourite Edinburgh bar."
+    },
+    {
+      "id": "e289c4d97dc38166",
+      "title": "Review: Moonrays, London",
+      "source": "CLASS",
+      "sourceId": "class",
+      "link": "http://classbarmag.com/news/fullstory.php/aid/2484/Review:_Moonrays,_London.html",
+      "date": "2026-12-10T05:00:00Z",
+      "excerpt": "Hamish Smith visits Moonrays - the bar that replaced Dram."
+    },
+    {
+      "id": "91f486235946dfe7",
+      "title": "Comment: A cocktail bar is a machine that turns ice, spirit and attention into money",
+      "source": "CLASS",
+      "sourceId": "class",
+      "link": "http://classbarmag.com/news/fullstory.php/aid/2478/Comment:_A_cocktail_bar_is_a_machine_that_turns_ice,_spirit_and_attention_into_money.html",
+      "date": "2026-12-10T05:00:00Z",
+      "excerpt": "As our bars get busy, the machine that is service needs to be finely tuned accordingly, says Marc Griffiths of World Famous Dive Bars in Bristol."
+    },
+    {
+      "id": "b43a900b13455150",
+      "title": "Product launch: Savoia Oro",
+      "source": "CLASS",
+      "sourceId": "class",
+      "link": "http://classbarmag.com/news/fullstory.php/aid/2483/Product_launch:_Savoia_Oro.html",
+      "date": "2026-12-10T05:00:00Z",
+      "excerpt": "A century on from Prohibition, Giuseppe Gallo’s Savoia revives a 1920s idea with a non-alcoholic vino aperitivo made from de-alcoholised Cortese wine and inspired by Italy’s vermouth heritage…"
+    },
     {
       "id": "5fa8ea0aa2e5b0f3",
       "title": "The 13 Most Popular Rum Brands in the World for 2026",
@@ -119,15 +200,6 @@
       "excerpt": "In a shaky fiscal climate with spiking raw-material costs and declining beer sales, opening a new brewery seemingly runs counter to reality. Optimism? In this economy? But defying the odds is nothing…"
     },
     {
-      "id": "1444c58d0770e746",
-      "title": "Hamish Smith: London's bar scene is burning - burning hot!",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2474/Hamish_Smith:_London_s_bar_scene_is_burning_-_burning_hot!.html",
-      "date": "2026-12-07T05:00:00Z",
-      "excerpt": "Contrary to a gathering opinion that the UK’s capital has had its day as the world centre of cocktail bars, Hamish Smith argues that it is actually in a constant loop of regeneration."
-    },
-    {
       "id": "8ad8c7079c73ffef",
       "title": "Drink of the Week: Almave Nonalcoholic Paloma",
       "source": "Imbibe",
@@ -144,51 +216,6 @@
       "link": "https://vinepair.com/articles/where-to-drink-in-nyc-right-now/",
       "date": "2026-12-04T14:30:51Z",
       "excerpt": "When the VinePair team isn’t busy working at HQ, we’re in the field doing what we do best: scoping out the best cocktails, wine, and beer in the five boroughs. Here are the cool, current, and…"
-    },
-    {
-      "id": "9633196ca310c802",
-      "title": "Booze News Weekly Roundup: Empire Merchants Announces Closure, Non-Alcoholic Wine Feels Holiday Season Boost, and More",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/booze-news/booze-news-weekly-roundup-global-alcohol-early-2026-insights/",
-      "date": "2026-12-04T13:30:50Z",
-      "excerpt": "This is VinePair’s Booze News Weekly Roundup, where we gather the hottest headlines and product releases every Friday for a snapshot of what’s happening in the beverage alcohol industry. This week…"
-    },
-    {
-      "id": "bed84d363e2662fe",
-      "title": "The 7 Best Scotches to Gift This Holiday (2026)",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/buy-this-booze/best-scotches-to-gift-2026/",
-      "date": "2026-12-04T11:55:14Z",
-      "excerpt": "When choosing a bottle for Scotch lovers, finding the right expression is essential. The spirit category is known for its robust range in flavor, and most whisky enjoyers have specific tastes. Scotch…"
-    },
-    {
-      "id": "0e388c48a9f0e9da",
-      "title": "The VinePair Podcast: The Best Spirits of 2026",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/vp-podcast-best-spirits-2026/",
-      "date": "2026-12-04T11:30:13Z",
-      "excerpt": "Today on the “VinePair Podcast,” spirits editor Aaron Goldfarb joins Adam, Joanna, and Zach to discuss this year’s list of the top 50 spirits. How surprising was it that the top spot went to a…"
-    },
-    {
-      "id": "b0452122d79385e8",
-      "title": "The 7 Best Red Wines to Gift this Holiday (2026)",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/buy-this-booze/best-red-wines-for-gifting-2026/",
-      "date": "2026-12-03T14:00:54Z",
-      "excerpt": "The idea of gifting red wine can be intimidating, often conjuring images of hefty, $300 bottles of Napa Cab or impossible-to-find Burgundy vintages. But sharing a great bottle of wine with friends…"
-    },
-    {
-      "id": "e2e8e6951d186b03",
-      "title": "Gingerbread Negroni",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/cocktail-recipe/gingerbread-negroni/",
-      "date": "2026-12-03T13:30:00Z",
-      "excerpt": "The article Gingerbread Negroni appeared first on VinePair ."
     },
     {
       "id": "305e3b86c61eca2e",
@@ -216,15 +243,6 @@
       "link": "https://punchdrink.com/articles/underrated-whiskey-cocktails-recipes-bourbon-rye-scotch/",
       "date": "2026-12-02T11:00:53Z",
       "excerpt": "From a European modern classic to an Old-Fashioned Appetizer and more."
-    },
-    {
-      "id": "37a21dc77fa59f39",
-      "title": "Raising the Bar: Don Julio at the BAFTAs",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2472/Raising_the_Bar:_Don_Julio_at_the_BAFTAs.html",
-      "date": "2026-12-02T05:00:00Z",
-      "excerpt": "Don Julio Tequila, Official Spirit Partner of the EE BAFTA Film Awards, has launched a programme that will see one UK bar team take over the Don Julio Winners' Bar at the Film Awards on 21st…"
     },
     {
       "id": "72653b941d580697",
@@ -288,24 +306,6 @@
       "link": "https://punchdrink.com/articles/gift-guide-bartenders-cocktails-drinks-2025/",
       "date": "2026-11-25T11:00:25Z",
       "excerpt": "Martini lovers to Negroni devotees, we’ve got you covered."
-    },
-    {
-      "id": "122ba01e48b777f2",
-      "title": "CLASS Winter 2026 launches",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2455/CLASS_Winter_2026_launches.html",
-      "date": "2026-11-23T05:00:00Z",
-      "excerpt": "Editor Hamish Smith introduces the latest magazine. Access the digital magazine here. Not subscribed? Bartenders can sign up for a hard copy here."
-    },
-    {
-      "id": "059de9bc9addb42c",
-      "title": "Schofield’s Bar London opens",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2457/Schofield_92s_Bar_London_opens.html",
-      "date": "2026-11-23T05:00:00Z",
-      "excerpt": "Joe and Daniel Schofield have opened the sequel to their eponymous Manchester bar in Seven Dials, Covent Garden."
     }
   ]
 }
