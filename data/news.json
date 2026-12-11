@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-10T22:42:49Z",
+  "updated": "2026-12-11T23:30:29Z",
   "items": [
+    {
+      "id": "dc5dbf050f42694d",
+      "title": "Drink of the Week: Poli Herbalis Amaro",
+      "source": "Imbibe",
+      "sourceId": "imbibe",
+      "link": "https://imbibemagazine.com/drink-of-the-week-poli-herbalis-amaro/",
+      "date": "2026-12-11T15:13:56Z",
+      "excerpt": "An elegant amaro that’s ideal for wintry feasts and festivities."
+    },
+    {
+      "id": "d38b0b74e0b9324a",
+      "title": "Booze News Weekly Roundup: Federal Hemp Ban Goes Into Effect, SpikedAde Adds Two New Flavors, and More",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/booze-news/booze-news-weekly-roundup-federal-hemp-ban-begins/",
+      "date": "2026-12-11T13:30:20Z",
+      "excerpt": "This is VinePair’s Booze News Weekly Roundup, where we gather the hottest headlines and product releases every Friday for a snapshot of what’s happening in the beverage alcohol industry. The biggest…"
+    },
+    {
+      "id": "91ad9e47d996f084",
+      "title": "The 7 Best White Wines to Gift This Holiday (2026)",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/buy-this-booze/best-white-wines-for-gifting-2026/",
+      "date": "2026-12-11T13:00:12Z",
+      "excerpt": "Around the holidays, most people typically associate gifting wine with bold reds or shiny bottles of Champagne. But with white wine’s (growing) mass appeal, it deserves to be considered as a go-to…"
+    },
+    {
+      "id": "d49ffdbb0c4d1f48",
+      "title": "10 of the Most Over-the-Top Martini Services in NYC Right Now",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/10-over-the-top-martini-services-nyc/",
+      "date": "2026-12-11T11:55:52Z",
+      "excerpt": "It’s well known that New York is a Martini city. The Art Deco and Art Nouveau architecture, longstanding cocktail culture, and modern metropolitan flair together build an environment that befits the…"
+    },
+    {
+      "id": "537e512b1de08e01",
+      "title": "In 2026, Here’s How Boiron Lent a Natural Approach to Cocktail-Making",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/boiron-cocktail-puree/",
+      "date": "2026-12-11T11:30:37Z",
+      "excerpt": "Cocktails are an enduring hallmark of culture, constantly evolving to reflect the attitudes, economics, and beliefs of the people drinking them. As the end of 2026 approaches, it’s possible to look…"
+    },
+    {
+      "id": "a9e92d4c1c8888cb",
+      "title": "The VinePair Podcast: Does Private Equity Funding Keep Customers Away?",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/vp-podcast-can-private-equity-prevent-customers/",
+      "date": "2026-12-11T11:00:59Z",
+      "excerpt": "Today on the “VinePair Podcast,” Adam, Joanna, and Zach dig into the question of whether or not private equity money in the hospitality industry is becoming a deterrent for customers. Does accepting…"
+    },
+    {
+      "id": "2e0343b9a5855fc3",
+      "title": "Becky Paskin launches Community Cocktails charity initiative",
+      "source": "CLASS",
+      "sourceId": "class",
+      "link": "http://classbarmag.com/news/fullstory.php/aid/2486/Becky_Paskin_launches_Community_Cocktails_charity_initiative.html",
+      "date": "2026-12-11T05:00:00Z",
+      "excerpt": "Drinks writer and presenter Becky Paskin has joined forces with Brighton & Hove’s bar community to launch a new limited edition series of canned cocktails to support local charitable projects, with…"
+    },
     {
       "id": "4cba3522768ce29c",
       "title": "The 10 Most Expensive Bordeaux Wines in the World (2026)",
@@ -137,24 +200,6 @@
       "excerpt": "In whiskey parlance, a cask-strength bourbon is a bourbon that’s bottled at the proof it is when it’s finished aging in the barrel without the addition of water to bring down the alcohol by volume…"
     },
     {
-      "id": "8d675c83f6674a54",
-      "title": "The VinePair Podcast: Is It Time to Return to Classic Cocktails?",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/vp-podcasts-return-to-classic-cocktails/",
-      "date": "2026-12-08T11:30:50Z",
-      "excerpt": "Today on the “VinePair Podcast,” Adam, Joanna, and Zach wonder whether public sentiment has swung back toward classic cocktails. Should old-school drinks be the focal point for most bar programs…"
-    },
-    {
-      "id": "a40bbc0d173c66bb",
-      "title": "We Asked 5 Bartenders What Makes the Perfect Guinness Pour. Here’s What They Said",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/we-asked-5-bartenders-what-makes-the-perfect-guinness-pour/",
-      "date": "2026-12-08T11:30:30Z",
-      "excerpt": "There’s something iconic about a perfectly poured pint of Guinness. From its deep ruby-black color and creamy white head to the mesmerizing cascade of bubbles as the beer settles, it’s a drink that’s…"
-    },
-    {
       "id": "f95853c7ffce9861",
       "title": "Why Does my Martini Look Like It’s Dressed for Berghain?",
       "source": "Punch",
@@ -182,24 +227,6 @@
       "excerpt": "Creative ways to incorporate coffee into your cocktail shaker."
     },
     {
-      "id": "8f5073352683cbb7",
-      "title": "The 7 Best Gins to Gift This Holiday (2026)",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/buy-this-booze/the-7-best-gins-to-gift-this-holiday-2026/",
-      "date": "2026-12-07T14:00:12Z",
-      "excerpt": "Gin is one of the most favorable spirits in the U.S. right now, with cocktails like the Martini and the Negroni maintaining their hold on drinkers and the Gimlet making its comeback. And while…"
-    },
-    {
-      "id": "1d74e546475562a4",
-      "title": "The 27 Best New Breweries of 2026, According to Beer Pros",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/best-new-breweries-2026/",
-      "date": "2026-12-07T11:55:36Z",
-      "excerpt": "In a shaky fiscal climate with spiking raw-material costs and declining beer sales, opening a new brewery seemingly runs counter to reality. Optimism? In this economy? But defying the odds is nothing…"
-    },
-    {
       "id": "8ad8c7079c73ffef",
       "title": "Drink of the Week: Almave Nonalcoholic Paloma",
       "source": "Imbibe",
@@ -207,15 +234,6 @@
       "link": "https://imbibemagazine.com/drink-of-the-week-almave-nonalcoholic-paloma/",
       "date": "2026-12-04T15:20:12Z",
       "excerpt": "A compelling spirit-free RTD by a tequila master distiller."
-    },
-    {
-      "id": "b918174be0a32332",
-      "title": "Where To Drink in NYC Right Now (December 2026)",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/where-to-drink-in-nyc-right-now/",
-      "date": "2026-12-04T14:30:51Z",
-      "excerpt": "When the VinePair team isn’t busy working at HQ, we’re in the field doing what we do best: scoping out the best cocktails, wine, and beer in the five boroughs. Here are the cool, current, and…"
     },
     {
       "id": "305e3b86c61eca2e",
@@ -245,15 +263,6 @@
       "excerpt": "From a European modern classic to an Old-Fashioned Appetizer and more."
     },
     {
-      "id": "72653b941d580697",
-      "title": "What Are You Pouring for the Holidays?",
-      "source": "Imbibe",
-      "sourceId": "imbibe",
-      "link": "https://imbibemagazine.com/what-are-you-pouring-for-the-holidays/",
-      "date": "2026-11-30T15:48:10Z",
-      "excerpt": "Celebratory bottles beyond Champagne."
-    },
-    {
       "id": "e40fc369983ed64f",
       "title": "The Most Popular Cocktails of November",
       "source": "Punch",
@@ -270,15 +279,6 @@
       "link": "https://punchdrink.com/articles/best-martini-cocktail-recipes/",
       "date": "2026-11-27T11:00:19Z",
       "excerpt": "Our favorite takes on the timeless template—classic, dirty, modern and beyond."
-    },
-    {
-      "id": "2b4da30c02b72899",
-      "title": "Angelos Bafas departs Cato as Francesco 'Franky' Delfino joins as GM",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2464/Angelos_Bafas_departs_Cato_as_Francesco__Franky__Delfino_joins_as_GM.html",
-      "date": "2026-11-26T05:00:00Z",
-      "excerpt": "Angelos Bafas has left Cato – the bar he co-opened with hospitality group Bart & Taylor a year ago – while Francesco 'Franky' Delfino has taken over at the bar as GM and creative lead."
     },
     {
       "id": "3bbc15f3bfaafe70",
