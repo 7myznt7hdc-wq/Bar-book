@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-18T12:44:49Z",
+  "updated": "2026-12-19T12:06:27Z",
   "items": [
+    {
+      "id": "0403fc1d83a6d55d",
+      "title": "Drink of the Week: RumChata",
+      "source": "Imbibe",
+      "sourceId": "imbibe",
+      "link": "https://imbibemagazine.com/drink-of-the-week-rumchata/",
+      "date": "2026-12-18T15:49:45Z",
+      "excerpt": "An horchata-inspired liqueur for the holidays."
+    },
+    {
+      "id": "794472186b3a263a",
+      "title": "Booze News Weekly Roundup: Rombauer Announces New Winemaker, Buffalo Trace Revives Two Historic Whiskeys, and More",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/booze-news/booze-news-weekly-roundup-rombauer-hires-new-winemaker/",
+      "date": "2026-12-18T13:30:56Z",
+      "excerpt": "This is VinePair’s Booze News Weekly Roundup, where we gather the hottest headlines and product releases every Friday for a snapshot of what’s happening in the beverage alcohol industry. It was a…"
+    },
     {
       "id": "8ff35c7eee5adfbc",
       "title": "The 16 Best Under-$30 Spirits of 2026",
@@ -9,6 +27,15 @@
       "link": "https://vinepair.com/buy-this-booze/best-value-spirits-2026/",
       "date": "2026-12-18T11:55:28Z",
       "excerpt": "In recent years, much of the conversation around spirits has leaned into premiumization, allocated bottles, and limited-edition releases. But fear not: There are a ton of high-quality bottles with…"
+    },
+    {
+      "id": "5782081556e12879",
+      "title": "Lucia Montanelli to depart The Dorchester",
+      "source": "CLASS",
+      "sourceId": "class",
+      "link": "http://classbarmag.com/news/fullstory.php/aid/2496/Lucia_Montanelli_to_depart_The_Dorchester.html",
+      "date": "2026-12-18T05:00:00Z",
+      "excerpt": "Lucia Montanelli is to leave Vesper Bar at The Dorchester, with her last shift being December 31."
     },
     {
       "id": "95e636bbdbf9a623",
@@ -173,15 +200,6 @@
       "excerpt": "As VinePair looks back at 2026, one trend line was abundantly clear: it was a good year to be an RTD (ready-to-drink) beverage, or RTD cocktail. Among the findings from VinePair’s quarterly insights…"
     },
     {
-      "id": "991f39dbfe43d9a0",
-      "title": "Why Four Roses Bourbon and Don Fulano Tequila Should Be Your Go-To Cocktail Spirits",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/why-four-roses-bourbon-and-don-fulano-tequila-should-be-your-go-to-cocktail-spirits/",
-      "date": "2026-12-15T09:30:32Z",
-      "excerpt": "The rumors are true, albeit slightly exaggerated, but there’s more to the story than that statement reveals. Younger consumers are still going out and enjoying bar culture, but they are also drinking…"
-    },
-    {
       "id": "0a2138946beb75fe",
       "title": "How Eggnog Became So Divisive",
       "source": "Imbibe",
@@ -207,15 +225,6 @@
       "link": "http://classbarmag.com/news/fullstory.php/aid/2491/Comment:_A_cocktail_is_more_than_its_invention_.html",
       "date": "2026-12-14T05:00:00Z",
       "excerpt": "Riccardo Grechi from The Double Strainer guest writes a piece on the importance of 'handing-over' a newly created cocktail."
-    },
-    {
-      "id": "24adb7fe16c34c28",
-      "title": "Seasonal cocktails: The Pecan Reserve Old Fashioned and The Mulled Martini",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2489/Seasonal_cocktails:_The_Pecan_Reserve_Old_Fashioned_and_The_Mulled_Martini.html",
-      "date": "2026-12-14T05:00:00Z",
-      "excerpt": "Clinton Cawood has two winter warmers for you to try yourself."
     },
     {
       "id": "dc5dbf050f42694d",
