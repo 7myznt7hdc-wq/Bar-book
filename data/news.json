@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-19T12:06:27Z",
+  "updated": "2026-12-21T15:20:11Z",
   "items": [
+    {
+      "id": "c3cc8f0cdbd670d5",
+      "title": "The Hidden Opportunity in Big Beer’s C-Suite Shakeup",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/hop-take-opportunity-in-beer-c-suite-shakeups/",
+      "date": "2026-12-21T14:00:59Z",
+      "excerpt": "In the mid-’90s, something strange began to happen to the American beer industry. The types of people working at the country’s biggest breweries began to change. Philip Van Munching, the…"
+    },
+    {
+      "id": "f3035f52a3a55b11",
+      "title": "Our Most Popular Recipes of 2026",
+      "source": "Punch",
+      "sourceId": "punch",
+      "link": "https://punchdrink.com/articles/most-popular-cocktail-recipes-2026/",
+      "date": "2026-12-21T11:00:09Z",
+      "excerpt": "From a Malört-and-elderflower cocktail to an Italian ski resort staple, here are the drinks you loved most this year."
+    },
     {
       "id": "0403fc1d83a6d55d",
       "title": "Drink of the Week: RumChata",
@@ -191,15 +209,6 @@
       "excerpt": "Let’s face it: a trip to Japan wouldn’t be complete without first seeking an authentic bowl of ramen, a dazzling omakase dinner, and a steaming ceramic cup of fresh matcha. In fact, many travelers…"
     },
     {
-      "id": "ec2e70c2a91bf216",
-      "title": "How GALLO Diversified Its RTD Offerings with Brands Like High Noon, VMC, and Lucky One",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/how-gallo-diversified-its-rtd-offerings/",
-      "date": "2026-12-15T10:00:37Z",
-      "excerpt": "As VinePair looks back at 2026, one trend line was abundantly clear: it was a good year to be an RTD (ready-to-drink) beverage, or RTD cocktail. Among the findings from VinePair’s quarterly insights…"
-    },
-    {
       "id": "0a2138946beb75fe",
       "title": "How Eggnog Became So Divisive",
       "source": "Imbibe",
@@ -245,15 +254,6 @@
       "excerpt": "Drinks writer and presenter Becky Paskin has joined forces with Brighton & Hove’s bar community to launch a new limited edition series of canned cocktails to support local charitable projects, with…"
     },
     {
-      "id": "91f486235946dfe7",
-      "title": "Comment: A cocktail bar is a machine that turns ice, spirit and attention into money",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2478/Comment:_A_cocktail_bar_is_a_machine_that_turns_ice,_spirit_and_attention_into_money.html",
-      "date": "2026-12-10T05:00:00Z",
-      "excerpt": "As our bars get busy, the machine that is service needs to be finely tuned accordingly, says Marc Griffiths of World Famous Dive Bars in Bristol."
-    },
-    {
       "id": "60b357b3b2e53e32",
       "title": "An Espresso Martini for Every Mood",
       "source": "Punch",
@@ -272,15 +272,6 @@
       "excerpt": "These designers are outfitting the cocktail in the jewelry and industrial-chic garnishes it deserves."
     },
     {
-      "id": "89daa0725af5f691",
-      "title": "Teddy’s opens at The Shepherd Mayfair",
-      "source": "CLASS",
-      "sourceId": "class",
-      "link": "http://classbarmag.com/news/fullstory.php/aid/2476/Teddy_92s_opens_at_The_Shepherd_Mayfair.html",
-      "date": "2026-12-08T05:00:00Z",
-      "excerpt": "Teddy’s, the new cocktail bar at The Shepherd Mayfair, has now opened its doors."
-    },
-    {
       "id": "305e3b86c61eca2e",
       "title": "Without These Drinks, Is It Even the Holidays?",
       "source": "Punch",
@@ -297,15 +288,6 @@
       "link": "https://punchdrink.com/articles/underrated-whiskey-cocktails-recipes-bourbon-rye-scotch/",
       "date": "2026-12-02T11:00:53Z",
       "excerpt": "From a European modern classic to an Old-Fashioned Appetizer and more."
-    },
-    {
-      "id": "e40fc369983ed64f",
-      "title": "The Most Popular Cocktails of November",
-      "source": "Punch",
-      "sourceId": "punch",
-      "link": "https://punchdrink.com/articles/most-popular-best-cocktail-recipes-november-2026/",
-      "date": "2026-11-30T11:00:10Z",
-      "excerpt": "Here are the drinks that you couldn’t get enough of this month."
     }
   ]
 }
