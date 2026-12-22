@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-21T15:20:11Z",
+  "updated": "2026-12-22T14:00:09Z",
   "items": [
+    {
+      "id": "ff7d76817710c354",
+      "title": "We Asked 15 Bartenders: What’s Your Go-To Bourbon? (2026)",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/wa-bartenders-go-to-bourbon-2026/",
+      "date": "2026-12-22T11:55:34Z",
+      "excerpt": "If you’re a bourbon enthusiast, it’s easy to become enamored with a shiny new bottle or brand. After all, exploring new expressions is one of things that makes getting into bourbon fun. At the very…"
+    },
+    {
+      "id": "9beae3ad82b46cbe",
+      "title": "The VinePair Podcast: Have We Entered an Era of Nihilistic Drinking?",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/vp-podcast-are-we-in-nihilistic-drinking-era/",
+      "date": "2026-12-22T11:30:15Z",
+      "excerpt": "Today on the “VinePair Podcast,” Adam, Joanna, and Zach discuss a reason why drinking might be on the upswing among young people (and Millennials, too): nihilism. With the news full of stories about…"
+    },
     {
       "id": "c3cc8f0cdbd670d5",
       "title": "The Hidden Opportunity in Big Beer’s C-Suite Shakeup",
@@ -18,6 +36,15 @@
       "link": "https://punchdrink.com/articles/most-popular-cocktail-recipes-2026/",
       "date": "2026-12-21T11:00:09Z",
       "excerpt": "From a Malört-and-elderflower cocktail to an Italian ski resort staple, here are the drinks you loved most this year."
+    },
+    {
+      "id": "0fc321eb87700ab5",
+      "title": "Welcome to the 5-star neighbourhood bar",
+      "source": "CLASS",
+      "sourceId": "class",
+      "link": "http://classbarmag.com/news/fullstory.php/aid/2504/Welcome_to_the_5-star_neighbourhood_bar_.html",
+      "date": "2026-12-21T05:00:00Z",
+      "excerpt": "Brutes of Mayfair is more than a ‘Martini shop’ in London – it taps into the zeitgeist of changing tastes, says Hamish Smith"
     },
     {
       "id": "0403fc1d83a6d55d",
@@ -182,15 +209,6 @@
       "excerpt": "Today on the “VinePair Podcast,” Adam, Joanna, and Zach take issue with a number of prominent food critics who don’t drink, particularly when they review restaurants with a heavy focus on the…"
     },
     {
-      "id": "c94dbcabf46f076b",
-      "title": "We Invite You to Savor the Sour in 2027 [Infographic]",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/we-invite-you-to-savor-the-sour-in-2027-infographic/",
-      "date": "2026-12-15T11:00:44Z",
-      "excerpt": "If it seems like everyone these days is punching up their palates by shaking up tart and tangy cocktails, you’re not imagining things. As we look toward the new year, VinePair’s editorial team has…"
-    },
-    {
       "id": "66b0265f294d7261",
       "title": "This Mezcal and Coffee Amaro Is a Triple Threat",
       "source": "Punch",
@@ -198,15 +216,6 @@
       "link": "https://punchdrink.com/articles/migo-mapache-espadin-mezcal-coffee-amaro/",
       "date": "2026-12-15T11:00:31Z",
       "excerpt": "This versatile ingredient from Oaxaca is a natural addition to Carajillos, shakeratos and more."
-    },
-    {
-      "id": "1b162c790ca80819",
-      "title": "Drinks Experiences You Can Take Home",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/drinks-experiences-you-can-take-home/",
-      "date": "2026-12-15T10:30:00Z",
-      "excerpt": "Let’s face it: a trip to Japan wouldn’t be complete without first seeking an authentic bowl of ramen, a dazzling omakase dinner, and a steaming ceramic cup of fresh matcha. In fact, many travelers…"
     },
     {
       "id": "0a2138946beb75fe",
@@ -279,15 +288,6 @@
       "link": "https://punchdrink.com/articles/best-holiday-cocktails-eggnog-coquito/",
       "date": "2026-12-03T11:00:50Z",
       "excerpt": "Celebrate the season with a dozen festive staples from around the world."
-    },
-    {
-      "id": "d190db324c077a90",
-      "title": "Five Underrated Whiskey Cocktails",
-      "source": "Punch",
-      "sourceId": "punch",
-      "link": "https://punchdrink.com/articles/underrated-whiskey-cocktails-recipes-bourbon-rye-scotch/",
-      "date": "2026-12-02T11:00:53Z",
-      "excerpt": "From a European modern classic to an Old-Fashioned Appetizer and more."
     }
   ]
 }
