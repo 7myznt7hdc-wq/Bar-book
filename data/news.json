@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-31T14:31:35Z",
+  "updated": "2027-01-01T14:57:19Z",
   "items": [
+    {
+      "id": "b9b9e21c9f9c7f8b",
+      "title": "We Asked 10 Brewers: What’s the Next Big Beer Style? (2027)",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/wa-brewers-next-big-beer-style-2027/",
+      "date": "2027-01-01T11:55:24Z",
+      "excerpt": "Modern beer culture ebbs and flows on style trends. It’s been that way for the past three decades or so. Looking back on when certain brews attained “it” status provides a handy little snapshot of…"
+    },
+    {
+      "id": "71e0d06705e38b4b",
+      "title": "The VinePair Podcast: Our Favorite Drinks of 2026",
+      "source": "VinePair",
+      "sourceId": "vinepair",
+      "link": "https://vinepair.com/articles/vp-podcast-favorite-drinks-2026/",
+      "date": "2027-01-01T11:30:26Z",
+      "excerpt": "Today on the “VinePair Podcast,” Adam, Joanna, Zach, and other members of the VinePair staff reflect on their favorite drinks and most memorable drinking occasions of the year. The article The…"
+    },
+    {
+      "id": "85ace01f2b028653",
+      "title": "Our Favorite Nonalcoholic Cocktails",
+      "source": "Punch",
+      "sourceId": "punch",
+      "link": "https://punchdrink.com/articles/best-easy-nonalcoholic-cocktail-recipes/",
+      "date": "2027-01-01T11:00:57Z",
+      "excerpt": "An updated guide for Dry January or whenever you want a zero-proof drink."
+    },
+    {
+      "id": "7538cdb368e1f505",
+      "title": "Drink of the Week: Billecart-Salmon Le Blanc de Blancs NV",
+      "source": "Imbibe",
+      "sourceId": "imbibe",
+      "link": "https://imbibemagazine.com/drink-of-the-week-billecart-salmon-le-blanc-de-blancs-nv/",
+      "date": "2026-12-31T21:40:36Z",
+      "excerpt": "There’s no better way to turn any night into a party."
+    },
     {
       "id": "78e6e0babb6bfeae",
       "title": "Ask a Sommelier: What Is a Wine Cradle and Why Is it Used to Serve Certain Bottles?",
@@ -81,15 +117,6 @@
       "link": "https://imbibemagazine.com/imbibe-75-gloom-coffee/",
       "date": "2026-12-30T15:06:28Z",
       "excerpt": "This Seattle café and roastery features single-producer coffees and NA cocktails."
-    },
-    {
-      "id": "338ae47eaa46c76e",
-      "title": "Imbibe 75 Person to Watch: Karen Fu",
-      "source": "Imbibe",
-      "sourceId": "imbibe",
-      "link": "https://imbibemagazine.com/imbibe-75-person-to-watch-karen-fu/",
-      "date": "2026-12-30T15:03:28Z",
-      "excerpt": "This Imbibe 75 bartender has made a career of cultivating ambitious drinking destinations."
     },
     {
       "id": "7485f4446c4bea17",
@@ -282,24 +309,6 @@
       "excerpt": "Whether you’re hosting a simple gathering with loved ones or honoring a meaningful milestone, every festive celebration calls for a bottle of Champagne. Since this style of sparkling wine can only be…"
     },
     {
-      "id": "1c6bc97563b06506",
-      "title": "The Buildout Podcast: Stone & Soil",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/the-buildout/stone-and-soil/",
-      "date": "2026-12-24T11:30:54Z",
-      "excerpt": "This episode of The Buildout is brought to you by Farmer’s Gin. As a bartender, I’m always looking for spirits I’d feel confident pouring and recommending to guests, and Farmer’s Gin is one of them…"
-    },
-    {
-      "id": "9127ae2c5ca830a8",
-      "title": "Wine 101: One Take: End Of Year Thoughts On Wine",
-      "source": "VinePair",
-      "sourceId": "vinepair",
-      "link": "https://vinepair.com/articles/wine-101-podcast-year-end-thoughts-on-wine/",
-      "date": "2026-12-24T11:00:34Z",
-      "excerpt": "Today on “Wine 101,” Keith reflects on the year in wine, reminiscing on some stellar trips across the U.S. and the most memorable bottles he drank in 2026. He just presses record and riffs on wine…"
-    },
-    {
       "id": "a1ada0dc9ce1ed08",
       "title": "Kyle Jamieson \"steps back\" from Edinburgh bars Nauticus, Dogstar and The Keelson",
       "source": "CLASS",
@@ -397,15 +406,6 @@
       "link": "https://punchdrink.com/articles/make-your-espresso-martini-cocktail-extra-modern/",
       "date": "2026-12-09T11:00:57Z",
       "excerpt": "From a coconut rum–based take to an N/A option, here are our favorite recipes for the modern classic."
-    },
-    {
-      "id": "f95853c7ffce9861",
-      "title": "Why Does my Martini Look Like It’s Dressed for Berghain?",
-      "source": "Punch",
-      "sourceId": "punch",
-      "link": "https://punchdrink.com/articles/martini-accessories-jewelry-cocktail-garnish-trend/",
-      "date": "2026-12-08T11:00:29Z",
-      "excerpt": "These designers are outfitting the cocktail in the jewelry and industrial-chic garnishes it deserves."
     }
   ]
 }
